@@ -128,13 +128,13 @@
 <header>
   <a class="back" href="/hudspeedo/">&#8592; HudSpeedo</a>
   <h1>Hud<span>Speedo</span></h1>
-  <span class="updated">Updated September 2026</span>
+  <span class="updated">Updated December 2026</span>
 </header>
 
 <main>
 
   <div class="intro">
-    HudSpeedo has no accounts and no server of its own. Your rides are recorded and kept on your device. One feature sends location-derived requests to a third party, and it is described below.
+    HudSpeedo has no accounts and no server of its own. Your rides are recorded and kept on your device. Two features send location-derived requests to a third party, and they are described below.
   </div>
 
   <section>
@@ -145,9 +145,10 @@
   <section>
     <h2>Location Data</h2>
     <p>Location access is used to calculate speed, distance, heading and ride path. That work happens <strong>on your device</strong>, and your ride history &mdash; every saved route, including the one drawn on the map &mdash; is stored only on your device and is never uploaded.</p>
-    <p>One feature does send requests derived from your location to a third party. It receives no ride history, no identity and no account information:</p>
+    <p>Two features do send requests derived from your location to a third party. They receive no ride history, no identity and no account information:</p>
     <ul>
-      <li><strong>Route maps.</strong> Opening the map for a saved ride requests map tiles for the area shown from OpenFreeMap, as any map application does. This reveals which area is being looked at.</li>
+      <li><strong>Route maps.</strong> Opening the map for a saved ride requests map tiles for the area shown from OpenFreeMap, as any map application does. This reveals which area is being looked at. The live map does the same for the area you are riding through while it is open.</li>
+      <li><strong>Place search.</strong> When you search for a place, the text you typed and the area around you go to the address lookup built into your phone, which on most phones is provided by Google. Choosing directions opens Google Maps with that destination. Nothing is sent unless you search.</li>
     </ul>
     <p>Ride recording continues while the screen is off. On Android this runs as a location foreground service with a visible notification. On iOS it uses background location, for which the app asks permission separately.</p>
   </section>
@@ -169,6 +170,7 @@
     <ul>
       <li><strong>OpenFreeMap</strong> &mdash; map tiles for route maps</li>
       <li><strong>Adapty</strong> &mdash; purchase validation</li>
+      <li><strong>Your phone's address lookup</strong> &mdash; place search, only when you use it; Google on most phones</li>
     </ul>
   </section>
 
