@@ -134,12 +134,12 @@
 <main>
 
   <div class="intro">
-    HudSpeedo has no accounts and no server of its own. Your rides are recorded and kept on your device. Two features send location-derived requests to a third party, and they are described below.
+    HudSpeedo has no accounts. Your rides are recorded and kept on your device. Two features send location-derived requests to a third party, and a group ride, if you join one, sends your position to that group. All of them are described below.
   </div>
 
   <section>
     <h2>Data We Collect</h2>
-    <p>HudSpeedo collects <strong>no personal information</strong>. There is no account, no email address and no registration, and the app operates no server of its own.</p>
+    <p>HudSpeedo collects <strong>no personal information</strong>. There is no account, no email address and no registration, and no profile of you anywhere. The only server of our own passes messages between the riders of a group ride; it cannot read them and keeps nothing.</p>
   </section>
 
   <section>
@@ -153,6 +153,11 @@
     <p>Ride recording continues while the screen is off. On Android this runs as a location foreground service with a visible notification. On iOS it uses background location, for which the app asks permission separately.</p>
   </section>
 
+  <section>
+    <h2>Group Rides</h2>
+    <p>If you start or join a group ride, your position, speed, direction and the name you chose are sent to the other riders in that group until you leave it, also while the screen is off. A notification is shown for as long as this goes on. They are encrypted on your phone with a key that is only in the invitation link.</p>
+    <p>Our server passes them on without being able to read them and stores nothing: no positions, no names, no addresses. It is reached through Cloudflare, which sees your IP address as any network provider does. Anyone who has the invitation link can join and see the group, so send it only to people you ride with. If you never use group rides, nothing is sent.</p>
+  </section>
   <section>
     <h2>Motion Sensors</h2>
     <p>Accelerometer and gyroscope readings are used to calculate lean angle and G-force in real time. This data is processed entirely on-device and is never transmitted.</p>
@@ -170,7 +175,8 @@
     <ul>
       <li><strong>OpenFreeMap</strong> &mdash; map tiles for route maps</li>
       <li><strong>Adapty</strong> &mdash; purchase validation</li>
-      <li><strong>Your phone's address lookup</strong> &mdash; place search, only when you use it; Google on most phones</li>
+      <li><strong>Our group ride server</strong>, through Cloudflare &mdash; only while you are in a group ride</li>
+    <li><strong>Your phone's address lookup</strong> &mdash; place search, only when you use it; Google on most phones</li>
     </ul>
   </section>
 
