@@ -134,7 +134,7 @@
 <main>
 
   <div class="intro">
-    HudSpeedo has no accounts. Your rides are recorded and kept on your device. Two features send location-derived requests to a third party, and a group ride, if you join one, sends your position to that group. All of them are described below.
+    HudSpeedo has no accounts. Your rides are recorded and kept on your device. Two features send location-derived requests to a third party, and a group ride, if you join one, sends your position, and your voice if you switch voice chat on, to that group. All of them are described below.
   </div>
 
   <section>
@@ -157,6 +157,7 @@
     <h2>Group Rides</h2>
     <p>If you start or join a group ride, your position, speed, direction and the name you chose are sent to the other riders in that group until you leave it, also while the screen is off. A notification is shown for as long as this goes on. They are encrypted on your phone with a key that is only in the invitation link.</p>
     <p>Our server passes them on without being able to read them and stores nothing: no positions, no names, no addresses. While you are connected it counts the connections from your IP address, so that nobody can take up every place; the count is gone when you disconnect. It is reached through Cloudflare, which sees your IP address as any network provider does. Anyone who has the invitation link can join and see the group, so send it only to people you ride with. If you never use group rides, nothing is sent.</p>
+    <p><strong>Voice chat and the microphone.</strong> Inside a group you can switch voice chat on. It is off until you do, and Android then asks for the microphone permission. While it is on, the app listens to the microphone, also with the screen off, and your phone itself decides when somebody is speaking (you can also choose to open the microphone only for replies or with a button). Only speech is sent, encrypted on your phone like your position, to the riders in that group. Neither the app nor our server records it or keeps it, and nobody outside the group can listen. A notification is shown while the microphone may be used. It stops when you switch voice chat off or leave the group.</p>
   </section>
   <section>
     <h2>Motion Sensors</h2>
